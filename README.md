@@ -2,10 +2,10 @@
 
 Clean public mirror of the Porta MT: AirHub browser manager and its user manuals:
 
-- AirHub Manager: https://fballer.github.io/ModelT_AirDrive_Web/airhub.html
-- User Manual (Model 100/102): https://fballer.github.io/ModelT_AirDrive_Web/AirHub_User_Manual.pdf
-- User Manual (Model 200): https://fballer.github.io/ModelT_AirDrive_Web/AirHub_Model_200_User_Manual.pdf
-- Landing page: https://fballer.github.io/ModelT_AirDrive_Web/
+- AirHub Manager: https://fballer.github.io/ModelT_AirHub_Web/airhub.html
+- User Manual (Model 100/102): https://fballer.github.io/ModelT_AirHub_Web/AirHub_User_Manual.pdf
+- User Manual (Model 200): https://fballer.github.io/ModelT_AirHub_Web/AirHub_Model_200_User_Manual.pdf
+- Landing page: https://fballer.github.io/ModelT_AirHub_Web/
 
 Official AirHub pages on PortaCoCo:
 
